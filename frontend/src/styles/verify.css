@@ -1,0 +1,45 @@
+.otpContainer {
+  margin: auto;
+  max-width: 500px;
+  padding: 16px;
+  height: 80vh;
+  margin-top: 10vh;
+  text-align: center;
+}
+
+.otpUpper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.otpInputContainer {
+  margin: 24px 0px 24px 0px;
+  padding: 16px;
+  width: 100%;
+  background-color: var(--white-75);
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+}
+
+.otpInput {
+  font-size: 24px;
+  width: 100px;
+}
+
+.otpInput::placeholder {
+  font-size: 16px;
+}
+
+.otpContainer button {
+  margin-top: 24px;
+  margin: auto;
+  margin-bottom: 24px;
+}
+
+.resendButton {
+  color: rgb(88, 88, 181);
+  width: 100%;
+  margin-top: 48px;
+}

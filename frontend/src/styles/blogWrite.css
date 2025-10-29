@@ -1,0 +1,104 @@
+.blogWrite {
+  margin-top: 80px;
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 64px;
+}
+
+.blogWrite h3 {
+  color: var(--black-75);
+  margin-bottom: 24px;
+}
+
+.writeContainer {
+}
+
+.blogWrite textarea {
+  margin-bottom: 48px;
+  width: 100%;
+}
+
+.writeContainer {
+  position: relative;
+}
+
+.sideActions {
+  position: absolute;
+  right: -50px;
+  height: fit-content;
+}
+
+.title {
+  font-family: "Lora";
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--black-color);
+  letter-spacing: -2%;
+  width: fit-content;
+  flex-shrink: 0;
+  margin-bottom: 48px;
+  width: 100%;
+}
+
+.title::placeholder {
+  text-align: center;
+}
+
+.description {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--black-color);
+  letter-spacing: -1%;
+  line-height: 120%;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.sideActions > div {
+  width: fit-content;
+  position: fixed;
+  background-color: var(--white-color);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-radius: 4px;
+}
+
+.blogActions {
+  min-height: 30px;
+  min-width: 30px;
+  flex-shrink: 0;
+}
+
+.publishButtons {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.publishButtons img {
+  height: 35px;
+  width: 35px;
+}
+
+@media (max-width: 800px) {
+  .blogWrite {
+    width: 95%;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .sideActions {
+    right: 50px;
+  }
+}
+/* @TODO: Just asjust the right postion of this thing */

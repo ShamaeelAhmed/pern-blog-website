@@ -1,0 +1,106 @@
+.profileContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 48px 0px 160px 0px;
+  gap: 48px;
+  position: relative;
+}
+
+.profileContainer > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.profileContainer > div > p {
+  margin-left: 16px;
+}
+
+.profile .allBlogsContainer h2 {
+  text-align: start;
+}
+
+.allBlogsContainer {
+  width: 100%;
+  margin: auto;
+}
+
+.profileImage {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+.profileData {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.profileData img {
+  padding-bottom: 8px;
+  cursor: pointer;
+}
+
+.profileEditContainer {
+  position: absolute;
+  background-color: var(--white-color);
+  padding: 16px 120px;
+  border-radius: 8px;
+  left: 30vw;
+  top: -20px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+
+.profileEditContainer h3 {
+  margin: 16px 0px;
+}
+
+.closeIcon {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  right: 4px;
+  top: 0px;
+}
+
+.imgButton {
+  width: fit-content;
+  border: 2px solid black;
+  padding: 16px;
+  background-color: var(--secondary-color);
+  color: var(--black-75);
+}
+
+.profileEditContainer > h3 {
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .profile .allBlogsContainer h2 {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .profileContainer {
+    flex-direction: column;
+  }
+
+  .profileContainer {
+    margin-bottom: 80px;
+  }
+}

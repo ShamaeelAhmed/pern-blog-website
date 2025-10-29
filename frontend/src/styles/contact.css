@@ -1,0 +1,25 @@
+
+.contactContainer {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+
+}
+
+.sendMessageContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 300px;
+}
+
+.sendMessageContainer .input {
+    width: 100%;
+}
+
+textarea.input {
+    min-height: 150px;
+}

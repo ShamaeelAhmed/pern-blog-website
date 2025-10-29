@@ -1,0 +1,156 @@
+/* ************* HERO SECTION ******************* */
+.fullContainer.hero {
+  margin-bottom: 0px;
+}
+
+.heroSection {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  height: 90vh;
+  margin-bottom: 0px;
+}
+
+.buttonContainer {
+  text-align: center;
+}
+
+.heroSection h4 {
+  color: var(--black-75);
+  margin: 24px 0px;
+}
+
+.heroImgContainer {
+  margin-top: 48px;
+  width: 450px;
+  height: 450px;
+}
+
+.heroImg {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Make the hero Image retain it's aspect ratio */
+
+/* ***********************SECTION **************** */
+
+.sectionContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 64px 0px; */
+  gap: 24px;
+}
+
+.sectionContainer > .imgContainer {
+  width: 100%;
+  height: 60%;
+}
+
+.imgContainer > picture,
+.imgContainer > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.sectionContainer h2 {
+  padding: 24px 0px;
+}
+
+/* Students Taught Section */
+
+.darkContainer {
+  background-color: var(--black-color);
+  color: var(--white-color);
+  padding: 96px 0px;
+  text-align: center;
+}
+
+.darkContainer > * {
+  color: var(--white-color);
+}
+
+/* ******************Converse Section *********** */
+.converseSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+.heroImageContainerLittle {
+  display: none;
+}
+
+@media (max-width: 950px) {
+  .heroImgContainer {
+    width: 300px;
+    height: 300px;
+  }
+
+}
+
+@media (max-width: 700px) {
+  .heroSection {
+    margin-top: 40px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    height: auto;
+  }
+
+  .heroSection >div:nth-child(2) {
+    text-align: center;
+  }
+
+  .heroSection >div:nth-child(2) button {
+    margin: auto;
+  }
+
+  .heroImgContainer {
+    display: none;
+  }
+
+  .heroImageContainerLittle {
+    display: block;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    margin: auto;
+  }
+
+  .sectionContainer {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .imgContainer > img{
+    
+    height: 350px;
+  }
+
+  .sectionContainer h2 {
+    padding: 48px 0px 8px 0px;
+  }
+}
+@media (max-width: 800px) {
+}
+
+@media (max-width: 400px) {
+}
+
+@media (min-width: 1600px) {
+  .container {
+    width: 60%;
+  }
+}

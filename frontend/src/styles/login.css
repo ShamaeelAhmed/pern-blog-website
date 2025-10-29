@@ -1,0 +1,49 @@
+
+.loginContainer {
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 350px;
+    gap: 32px;
+}
+
+.loginUpperContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.loginUpperContainer img {
+    height: 120px;
+    width: 120px;
+}
+
+.loginContainer >div {
+    width: 100%;
+    /* border: 2px solid red; */
+}
+
+.loginDownContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.loginContainer .input {
+    width: 100%;
+}
+
+.loginContainer .button.stroked {
+    width: 100%;
+}
+
+@media (max-width: 400px) {
+    .loginContainer {
+        width: 90%;
+    }
+}
