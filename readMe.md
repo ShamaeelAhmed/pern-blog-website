@@ -49,7 +49,6 @@ Users can create accounts, write blogs, and interact with others — while an ad
 | **Authentication** | JWT + Google OAuth |
 | **File Uploads** | Cloudinary for image storage |
 
-> 💡 Adjust these if your setup differs (e.g., add “Custom API built in Express” or “PostgreSQL database hosted on Supabase”).
 
 ---
 
